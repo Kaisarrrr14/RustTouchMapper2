@@ -1,0 +1,12 @@
+G:\TKJ QAYSHAR\RustTouchMapper2\rust-daemon\target\aarch64-linux-android\debug\build\serde/8a0c7a5cfdd9e1f5\out\serde-8a0c7a5cfdd9e1f5.d: C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs G:\TKJ\ QAYSHAR\RustTouchMapper2\rust-daemon\target\aarch64-linux-android\debug\build\serde/34670be6559bac5d\out/private.rs
+
+G:\TKJ QAYSHAR\RustTouchMapper2\rust-daemon\target\aarch64-linux-android\debug\build\serde/8a0c7a5cfdd9e1f5\out\libserde-8a0c7a5cfdd9e1f5.rmeta: C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs G:\TKJ\ QAYSHAR\RustTouchMapper2\rust-daemon\target\aarch64-linux-android\debug\build\serde/34670be6559bac5d\out/private.rs
+
+C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs:
+C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs:
+C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs:
+C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs:
+C:\Users\kasmal\ nielsen\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs:
+G:\TKJ\ QAYSHAR\RustTouchMapper2\rust-daemon\target\aarch64-linux-android\debug\build\serde/34670be6559bac5d\out/private.rs:
+
+# env-dep:OUT_DIR=G:\\TKJ QAYSHAR\\RustTouchMapper2\\rust-daemon\\target\\aarch64-linux-android\\debug\\build\\serde/34670be6559bac5d\\out
