@@ -1,0 +1,2 @@
+﻿[target.aarch64-linux-android]
+linker = "G:/TKJ QAYSHAR/ndk/30.0.16248370/toolchains/llvm/prebuilt/windows-x86_64/bin/aarch64-linux-android37-clang.cmd"
